@@ -40,7 +40,7 @@ PS > [UnInt]::new([int]1)
 ERROR: EEK! IT'S AN INTEGER!!!!
 
 .NOTES
-Inspired by the great Micah Shonyo (SaintSatan)
+Inspired by the great Micah Shonyo (SaintSatan69)
 #>
 function ABOUT_UnInt {   
 }

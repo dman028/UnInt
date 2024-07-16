@@ -38,7 +38,7 @@ class unint : UInt {
     Provides several ingenious classes that literally are just the Unsigned Integers if you accidently include the "n" in your code.
 
     .NOTES
-    Inspired by the great Micah Shonyo (SaintSatan)
+    Inspired by the great Micah Shonyo (SaintSatan69)
 #>
 function ABOUT_UnInt {    
 }
