@@ -1,9 +1,11 @@
+---
 name: Issue Name
 about: What you are requesting
 title: "[DATE]: [TYPE] [NAME]"
 labels: incoming
 assignees: dman028
-description: "WHICH PART OF UNINT DO YOU USE?
+---
+WHICH PART OF UNINT DO YOU USE?
 
 WHAT PLATFORM ARE YOU USING POWERSHELL ON?
 
@@ -13,4 +15,4 @@ WHAT HAPPENED?
 
 WHAT SHOULD HAPPEN?
 
-_PLEASE_ CHECK FOR DUPLICATE REQUESTS. DID YOU DO SO?"
+_PLEASE_ CHECK FOR DUPLICATE REQUESTS. DID YOU DO SO?
