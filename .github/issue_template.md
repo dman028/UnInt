@@ -1,7 +1,7 @@
 ---
 name: Issue Name
 about: What you are requesting
-title: "[DATE]: [TYPE] [NAME]"
+title: "[DATE] [TYPE] [NAME]"
 labels: incoming
 assignees: dman028
 ---
